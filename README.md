@@ -55,18 +55,13 @@
 
 Voici les dernières mises à jour du projet :
 
-- [Note] Mise à jour automatique du README (183750d)
-- [Note] Mise à jour automatique du README (355d65a)
-- [Note] Mise à jour automatique du README (6d3bad3)
-- [Note] Mise à jour automatique du README (05a626d)
-- [Note] Mise à jour automatique du README (a84ee05)
+Aucun commit trouvé.
 
 ---
 
 ## [Contributeurs {#contributeurs}] Contributeurs
 
-- [actions-user](https://github.com/actions-user) (540 contributions)
-- [LC-BONNET](https://github.com/LC-BONNET) (18 contributions)
+Aucun contributeur trouvé.
 
 ---
 
