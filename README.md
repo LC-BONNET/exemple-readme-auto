@@ -2,7 +2,7 @@
 
 ![Mise à jour automatique du README](https://github.com/LC-BONNET/exemple-readme-auto/actions/workflows/update-readme.yml/badge.svg)
 
-> [Calendrier]️ Généré automatiquement le 2026-12-30
+> [Calendrier]️ Généré automatiquement le 2026-12-31
 
 ![Stars](https://img.shields.io/github/stars/LC-BONNET/exemple-readme-auto?style=social)
 ![Forks](https://img.shields.io/github/forks/LC-BONNET/exemple-readme-auto?style=social)
@@ -55,17 +55,17 @@
 
 Voici les dernières mises à jour du projet :
 
+- [Note] Mise à jour automatique du README (44a477f)
 - [Note] Mise à jour automatique du README (ee8365d)
 - [Note] Mise à jour automatique du README (1c64f7d)
 - [Note] Mise à jour automatique du README (f1196db)
 - [Note] Mise à jour automatique du README (3840b43)
-- [Note] Mise à jour automatique du README (6d200a3)
 
 ---
 
 ## [Contributeurs {#contributeurs}] Contributeurs
 
-- [actions-user](https://github.com/actions-user) (555 contributions)
+- [actions-user](https://github.com/actions-user) (556 contributions)
 - [LC-BONNET](https://github.com/LC-BONNET) (18 contributions)
 
 ---
